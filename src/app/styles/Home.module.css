@@ -1,0 +1,38 @@
+/* vamos definir p estilo do nosso conteiner principal para cobrir toda a tela */
+
+.container {
+  /*a propriedade heigth significa pegar 100% da altura da tela   */
+  height: 100vh;
+  /* usamos display flex para centralizar o conteúdo (logo e buscar nesse cado)  */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* background que esta dentro da pasta public/assests/imagens/background.png*/
+  background-image: url("/assets/images/background.png");
+
+  /* o background cover faz com que cubra toda a área  */
+  background-size: cover;
+  background-position: center; /* centraliza a imagem  */
+  background-attachment: fixed; /* faz com que a imagem fique fixa ao rolar a página  */
+}
+
+/* vamos colocar um leve camada escura por cima para o estilo futurista */
+
+.overlay {
+  position: absolute; /* para ficar por cima do conteiner  */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* cor preta com opacidade de 50%  */
+  z-index: -1; /* para ficar atrás do conteúdo  */
+}
+
+.content {
+  z-index: 2; /* para ficar na frente da overlay  e do background */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px; /* espaçamento entre a logo e o campo de busca  */
+}
